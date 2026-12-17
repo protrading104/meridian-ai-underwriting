@@ -25,9 +25,9 @@ A real-time insurance **underwriting dashboard** that scores policy applications
 
 ### ▶️ Video walkthrough
 
-<video src="https://github.com/protrading104/meridian-ai-underwriting/raw/main/media/demo.mp4" controls muted width="100%"></video>
+[![▶ Watch the demo](screenshots/video-poster.png)](media/demo.mp4)
 
-_(If the player doesn't load, [open the video here](media/demo.mp4).)_
+**▶️ Click the image above to play the demo.**
 
 ---
 _Portfolio demo. "Meridian Insurance" is fictional; all figures are sample data._
