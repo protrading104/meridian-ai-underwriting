@@ -2,6 +2,8 @@
 
 A real-time insurance **underwriting dashboard** that scores policy applications, prices premiums step-by-step, and shows the portfolio at a glance. Built as a self-contained front-end demo for a fictional insurer ("Meridian Insurance").
 
+> 💼 **Available for hire — [see my services on Fiverr →](https://www.fiverr.com/protrading104)**
+
 ## What it does
 
 - 📥 **Underwriting queue** — live policy applications (Auto / Home / Health / Term Life), each scored and priced in real time.
@@ -34,3 +36,4 @@ _(Full-length file: [media/demo.mp4](media/demo.mp4).)_
 
 ---
 _Portfolio demo. "Meridian Insurance" is fictional; all figures are sample data._
+_Need a dashboard or automation like this? → [My Fiverr profile](https://www.fiverr.com/protrading104)_
